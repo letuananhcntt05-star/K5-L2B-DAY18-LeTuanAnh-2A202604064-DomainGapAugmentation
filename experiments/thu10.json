@@ -1,0 +1,20 @@
+{
+  "note": "Từ thu5, tăng imgsz 480 lên 640: phóng ảnh lên giúp vật nhỏ ở xa (người, xe gần chân trời) có nhiều pixel hơn trên feature map.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "min_car": 1
+  },
+  "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.3,
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

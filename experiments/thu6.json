@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu5, thêm mosaic 1.0 (nâng cao): ghép 4 ảnh thành 1 tạo nhiều vật nhỏ và nền trộn thật với mô phỏng, giả thuyết là giúp person nhỏ ở xa.",
+  "real": 1,
+  "synth": {"count": 200, "min_car": 1},
+  "augment": {"hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4, "translate": 0.1, "scale": 0.3, "fliplr": 0.5, "mosaic": 1.0},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

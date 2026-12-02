@@ -1,0 +1,10 @@
+{
+  "note": "Giảm synthetic từ 200 xuống 100 ảnh: giả thuyết là ảnh thật chiếm tỉ lệ lớn hơn trong mỗi batch nên model ít bị kéo về miền mô phỏng.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

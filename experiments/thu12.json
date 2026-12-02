@@ -1,0 +1,20 @@
+{
+  "note": "Từ thu5, lặp 30 ảnh thật 3 lần (90 lượt) để cân bằng với 200 ảnh synthetic, giả thuyết model nghiêng về miền thật hơn.",
+  "real": 3,
+  "synth": {
+    "count": 200,
+    "min_car": 1
+  },
+  "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.3,
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

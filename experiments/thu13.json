@@ -1,0 +1,20 @@
+{
+  "note": "Kết hợp hai thay đổi có ích: imgsz 640 (thu10) và lặp ảnh thật 3 lần (thu12), giả thuyết là hai tác động cộng dồn.",
+  "real": 3,
+  "synth": {
+    "count": 200,
+    "min_car": 1
+  },
+  "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.3,
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

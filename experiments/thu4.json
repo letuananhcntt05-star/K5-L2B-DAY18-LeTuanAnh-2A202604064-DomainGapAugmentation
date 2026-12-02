@@ -1,0 +1,10 @@
+{
+  "note": "Giữ thu1 (200 ảnh synthetic) nhưng chỉ lấy ảnh có ít nhất 1 ô tô (min_car 1): loại cảnh xe buýt lớn chỉ có 1 người, có ảnh còn ô tô không được gán nhãn, nên model học car tốt hơn.",
+  "real": 1,
+  "synth": {"count": 200, "min_car": 1},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,81 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giữ nguyên thu2, chỉ bật lật ngang fliplr 0.5: xe và người trên đường đối xứng trái phải nên lật ngang nhân đôi dữ liệu mà không sai nhãn.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 84,
+  "labels": "e51b6e3878a5",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 9,
+        "fp": 12,
+        "ap50": 30.2,
+        "recall": 31.0,
+        "precision": 42.9
+      },
+      "car": {
+        "support": 105,
+        "tp": 66,
+        "fp": 20,
+        "ap50": 66.2,
+        "recall": 62.9,
+        "precision": 76.7
+      },
+      "all": {
+        "support": 134,
+        "tp": 75,
+        "fp": 32,
+        "ap50": 48.2,
+        "recall": 56.0,
+        "precision": 70.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 2,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 92.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}

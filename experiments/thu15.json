@@ -1,0 +1,20 @@
+{
+  "note": "Từ thu13, giảm synthetic có ô tô từ 200 xuống 100 để xem với imgsz 640 và ảnh thật lặp 3 lần thì cần bao nhiêu ảnh mô phỏng.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "min_car": 1
+  },
+  "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.3,
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

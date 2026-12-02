@@ -1,0 +1,20 @@
+{
+  "note": "Cấu hình giống hệt thu15, chạy seed 2 để so trung bình nhiều seed giữa 100 và 200 ảnh synthetic.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "min_car": 1
+  },
+  "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.3,
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

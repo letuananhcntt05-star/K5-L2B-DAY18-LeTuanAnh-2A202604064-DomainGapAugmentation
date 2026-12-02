@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu5, dán thêm người và ô tô cắt từ simulator vào bản sao của 30 ảnh thật (nâng cao): ảnh thật chỉ có 14 person nên tăng số person trên nền thật.",
+  "real": 1,
+  "synth": {"count": 200, "min_car": 1},
+  "augment": {"hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4, "translate": 0.1, "scale": 0.3, "fliplr": 0.5},
+  "offline": {"copies": 2, "apply_to": "real", "paste_person": 3, "paste_car": 2},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

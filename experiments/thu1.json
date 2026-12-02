@@ -1,0 +1,10 @@
+{
+  "note": "Thêm 200 ảnh mô phỏng chọn ngẫu nhiên vào 30 ảnh thật để xem AP50 trên ảnh thật có tăng không, nhất là lớp person vốn ít trong ảnh thật.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

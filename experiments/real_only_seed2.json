@@ -1,0 +1,12 @@
+{
+  "note": "Bản sao của baseline real_only chạy seed 2, để so chênh lệch với thu13 theo cùng seed.",
+  "real": 1,
+  "synth": {
+    "count": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

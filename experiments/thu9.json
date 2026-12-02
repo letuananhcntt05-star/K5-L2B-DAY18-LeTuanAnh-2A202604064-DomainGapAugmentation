@@ -1,0 +1,20 @@
+{
+  "note": "Từ thu5, tăng iterations 400 lên 1200: với augmentation mạnh model cần nhiều bước hơn để hội tụ, giả thuyết AP50 thật tăng.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "min_car": 1
+  },
+  "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.3,
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 1200,
+  "imgsz": 480,
+  "freeze": 10
+}

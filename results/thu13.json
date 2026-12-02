@@ -1,0 +1,87 @@
+{
+  "name": "thu13",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Kết hợp hai thay đổi có ích: imgsz 640 (thu10) và lặp ảnh thật 3 lần (thu12), giả thuyết là hai tác động cộng dồn.",
+    "real": 3,
+    "synth": {
+      "count": 200,
+      "min_car": 1
+    },
+    "augment": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.3,
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 88,
+  "labels": "e51b6e3878a5",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 17,
+        "fp": 9,
+        "ap50": 55.5,
+        "recall": 58.6,
+        "precision": 65.4
+      },
+      "car": {
+        "support": 105,
+        "tp": 70,
+        "fp": 21,
+        "ap50": 76.9,
+        "recall": 66.7,
+        "precision": 76.9
+      },
+      "all": {
+        "support": 134,
+        "tp": 87,
+        "fp": 30,
+        "ap50": 66.2,
+        "recall": 64.9,
+        "precision": 74.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      }
+    }
+  }
+}

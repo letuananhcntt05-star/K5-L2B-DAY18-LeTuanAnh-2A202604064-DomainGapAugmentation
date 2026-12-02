@@ -1,0 +1,87 @@
+{
+  "name": "thu11",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu5, bỏ freeze (train cả backbone): đặc trưng tầng đầu có thể cần thích nghi với màu của camera thật, dù dễ overfit hơn với ít ảnh.",
+    "real": 1,
+    "synth": {
+      "count": 200,
+      "min_car": 1
+    },
+    "augment": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.3,
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 0
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 95,
+  "labels": "e51b6e3878a5",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 3,
+        "fp": 6,
+        "ap50": 15.4,
+        "recall": 10.3,
+        "precision": 33.3
+      },
+      "car": {
+        "support": 105,
+        "tp": 51,
+        "fp": 14,
+        "ap50": 64.9,
+        "recall": 48.6,
+        "precision": 78.5
+      },
+      "all": {
+        "support": 134,
+        "tp": 54,
+        "fp": 20,
+        "ap50": 40.2,
+        "recall": 40.3,
+        "precision": 73.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 92.3,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 0,
+        "ap50": 96.2,
+        "recall": 95.8,
+        "precision": 100.0
+      }
+    }
+  }
+}

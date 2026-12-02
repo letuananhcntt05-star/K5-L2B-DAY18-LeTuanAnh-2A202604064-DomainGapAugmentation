@@ -1,0 +1,88 @@
+{
+  "name": "thu16_seed1",
+  "protocol": 2,
+  "seed": 1,
+  "config": {
+    "note": "Cấu hình giống hệt thu16, chạy seed 1 để so trung bình nhiều seed với thu15.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "min_car": 1,
+      "night": 0
+    },
+    "augment": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.3,
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 91,
+  "labels": "e51b6e3878a5",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 15,
+        "fp": 12,
+        "ap50": 57.1,
+        "recall": 51.7,
+        "precision": 55.6
+      },
+      "car": {
+        "support": 105,
+        "tp": 74,
+        "fp": 18,
+        "ap50": 80.4,
+        "recall": 70.5,
+        "precision": 80.4
+      },
+      "all": {
+        "support": 134,
+        "tp": 89,
+        "fp": 30,
+        "ap50": 68.8,
+        "recall": 66.4,
+        "precision": 74.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 4,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 92.3
+      }
+    }
+  }
+}

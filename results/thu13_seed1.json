@@ -1,0 +1,87 @@
+{
+  "name": "thu13_seed1",
+  "protocol": 2,
+  "seed": 1,
+  "config": {
+    "note": "Cấu hình giống hệt thu13, chạy seed 1 để đo độ dao động của AP50 do seed và nhóm ảnh synthetic được chọn.",
+    "real": 3,
+    "synth": {
+      "count": 200,
+      "min_car": 1
+    },
+    "augment": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.3,
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 89,
+  "labels": "e51b6e3878a5",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 18,
+        "fp": 8,
+        "ap50": 59.6,
+        "recall": 62.1,
+        "precision": 69.2
+      },
+      "car": {
+        "support": 105,
+        "tp": 69,
+        "fp": 15,
+        "ap50": 76.6,
+        "recall": 65.7,
+        "precision": 82.1
+      },
+      "all": {
+        "support": 134,
+        "tp": 87,
+        "fp": 23,
+        "ap50": 68.1,
+        "recall": 64.9,
+        "precision": 79.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 2,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.0
+      }
+    }
+  }
+}
